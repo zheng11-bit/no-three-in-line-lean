@@ -1,0 +1,25 @@
+# Lean / Lake build outputs & packages
+.lake/
+build/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archives, local scratch, drafts, and manuscript build directories
+*.tar.gz
+*.tgz
+*.tar.xz
+*.zip
+paper/
+merge_patches/
+scratch/
+CheckExit.lean
+NoThreeInLineComplete.lean
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~

@@ -1,0 +1,15 @@
+name = "no_three_in_line"
+version = "0.1.0"
+defaultTargets = ["NoThreeInLine"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "NoThreeInLine"
+
+[[lean_exe]]
+name = "verify_cert"
+root = "NoThreeInLine.Cert.Main"

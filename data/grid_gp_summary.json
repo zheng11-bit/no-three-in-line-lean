@@ -1,0 +1,35 @@
+{
+  "2000": {
+    "n": 2000,
+    "seed": 20263130,
+    "scheduled": 2811,
+    "scheduled_ratio": 1.4055,
+    "open_left": 742,
+    "final": 2996,
+    "ratio": 1.498,
+    "triples": 0,
+    "file": "data/grid_gp_n2000.txt"
+  },
+  "4000": {
+    "n": 4000,
+    "seed": 20265130,
+    "scheduled": 5775,
+    "scheduled_ratio": 1.44375,
+    "open_left": 910,
+    "final": 6036,
+    "ratio": 1.509,
+    "triples": 0,
+    "file": "data/grid_gp_n4000.txt"
+  },
+  "6000": {
+    "n": 6000,
+    "seed": 20267130,
+    "scheduled": 8781,
+    "scheduled_ratio": 1.4635,
+    "open_left": 841,
+    "final": 9071,
+    "ratio": 1.511833,
+    "triples": 0,
+    "file": "data/grid_gp_n6000.txt"
+  }
+}

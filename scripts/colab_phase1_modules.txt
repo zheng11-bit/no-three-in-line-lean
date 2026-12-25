@@ -1,0 +1,33 @@
+# Phase 1 + Post-Snapshot Verification Modules (30 modules, topological order)
+# 17 previously failed Colab modules:
+NoThreeInLine.Closure.ConcreteMissingHelpers
+NoThreeInLine.Closure.ConcreteBand1PureCap
+NoThreeInLine.Closure.ConcreteConStkTypes
+NoThreeInLine.Closure.ConcreteConSeqParams
+NoThreeInLine.Closure.ConcreteConSeqPoly
+NoThreeInLine.Closure.ConcreteConSeqHelpers
+NoThreeInLine.Closure.ConcreteConSeqWindow
+NoThreeInLine.Closure.ConcreteMissingHelpers2
+NoThreeInLine.Closure.ConcreteExtHighSlopeRes
+NoThreeInLine.Closure.ConcreteExtPreExtCore
+NoThreeInLine.Closure.ConcreteMissingHelpers3
+NoThreeInLine.Closure.ConcreteGloFinalDischarge
+NoThreeInLine.Closure.ConcreteStkCharEnergyDrift
+NoThreeInLine.Closure.ConcreteStkCharEnergyStep
+NoThreeInLine.Closure.ConcreteExtPreExt
+NoThreeInLine.Closure.ConcreteStkCharEnergyLinear
+NoThreeInLine.Closure.ConcreteStkCharEnergyDischarge
+# 13 post-snapshot / newly integrated modules:
+NoThreeInLine.Closure.ConcretePaperProcessWindow
+NoThreeInLine.Closure.ConcreteConStageWindow
+NoThreeInLine.Closure.ConcreteConPowerWindow
+NoThreeInLine.Closure.ConcreteConWindowReference
+NoThreeInLine.Closure.ConcreteConFrozenWindow
+NoThreeInLine.Closure.ConcreteConSeqDensity
+NoThreeInLine.Continuum.PureBradyQ32Params
+NoThreeInLine.Continuum.PureBradyRadon
+NoThreeInLine.Continuum.BradyQ32Certificate
+NoThreeInLine.Continuum.BradyQ32Scalar
+NoThreeInLine.Continuum.BradyQ32FlatColumn
+NoThreeInLine.Continuum.BradyQ32ScalarQuadtree
+NoThreeInLine.Continuum.BradyQ32HybridForest
